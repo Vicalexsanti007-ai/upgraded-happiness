@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawfect Pals | Dog Adoption</title>
+<style>
+    :root {
+        --primary-color: #ff914d;
+        --dark-color: #2d2d2d;
+        --light-bg: #fffaf5;
+        --white: #ffffff;
+        --shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--light-bg); color: var(--dark-color); line-height: 1.6; }
+    header {
+        background: var(--primary-color);
+        color: var(--white);
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    header h1 { font-size: 1.5rem; }
+    nav a { color: var(--white); margin-left: 1.5rem; text-decoration: none; font-weight: 600; }
+    section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+    h3 { font-size: 2.2rem; text-align: center; margin-bottom: 2.5rem; }
+    .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    
+    /* Reviews Section */
+    .review-card {
+        background: var(--white);
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+        border-left: 5px solid var(--primary-color);
+    }
+    .review-card .stars { color: #ffb700; font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .review-card .author { font-weight: 700; margin-top: 1rem; text-align: right; }
+    
+    /* Support/FAQ Section */
+    .faq-container { max-width: 800px; margin: 0 auto; }
+    details {
+        background: var(--white);
+        border-radius: 12px;
+        padding: 1.25rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow);
+        cursor: pointer;
+    }
+    summary { font-weight: 700; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details[open] { background: #fff8f2; }
+    details p { margin-top: 0.75rem; color: #555; }
+
+    /* Contact Section */
+    #contact-form {
+        max-width: 800px;
+        margin: 0 auto;
+        background: var(--white);
+        padding: 2.5rem;
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        display: grid;
+        gap: 1.25rem;
+    }
+    #contact-form label { font-weight: 600; margin-bottom: 0.25rem; display: block; }
+    #contact-form input, #contact-form textarea, #contact-form select {
+        width: 100%;
+        padding: 0.9rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 1rem;
+    }
+    #contact-form textarea { min-height: 150px; resize: vertical; }
+    .btn {
+        background: var(--primary-color);
+        color: var(--white);
+        padding: 1rem 2rem;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 700;
+        text-align: center;
+    }
+    .btn:hover { background: #e67e22; }
+    .form-response { text-align: center; padding: 2rem; }
+
+    footer {
+        background: var(--dark-color);
+        color: #ccc;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 3rem;
+    }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>🐾 Pawfect Pals</h1>
+    <nav>
+      <a href="#reviews">Reviews</a>
+      <a href="#support">Support</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="reviews">
+      <h3>Happy Tails from Happy Homes</h3>
+      <div class="grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The adoption process was so transparent and supportive. We adopted Buddy two months ago and he's been an absolute joy. The team at Pawfect Pals really cares."</p>
+          <div class="author">— Jessica L.</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I was a first-time dog owner and the FAQ section answered almost all my questions. Post-adoption support was also fantastic. Highly recommend!"</p>
+          <div class="author">— Michael B.</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Found our sweet Daisy through their site. The photos were accurate and the descriptions were honest. It's clear they put the dogs' welfare first."</p>
+          <div class="author">— Priya K.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="support">
+      <h3>Your Questions, Answered</h3>
+      <div class="faq-container">
+        <details>
+          <summary>What is the adoption process?</summary>
+          <p>Our process is simple: 1. Fill out the contact form below. 2. We'll schedule a meet & greet. 3. We perform a quick home check. 4. Once approved, you can take your new best friend home!</p>
+        </details>
+        <details>
+          <summary>How much is the adoption fee?</summary>
+          <p>The fee ranges from $150 to $300, depending on the dog's age and needs. This fee covers their spay/neuter surgery, all initial vaccinations, and a microchip.</p>
+        </details>
+        <details>
+          <summary>What if I need help after adoption?</summary>
+          <p>We offer lifetime support! You can call or email us anytime. We also provide a list of recommended trainers and veterinarians in the Springfield area.</p>
+        </details>
+        <details>
+          <summary>Can I volunteer or donate?</summary>
+          <p>Absolutely! Please select "Volunteer" or "Donate" in the contact form's subject line, and our coordinator will get in touch with you. We're always looking for more pals!</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Get in Touch</h3>
+      <form id="contact-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" required>
+          <option value="">--Please choose an option--</option>
+          <option value="Adoption">Adoption Inquiry</option>
+          <option value="Volunteer">Volunteering</option>
+          <option value="Support">Support Question</option>
+          <option value="Donation">Donation</option>
+        </select>
+        
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about the dog you're interested in, or how you'd like to help..." required></textarea>
+        
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Pawfect Pals. All Rights Reserved. Springfield, MA.</p>
+  </footer>
+
+<script>
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        const name = document.getElementById('name').value;
+        const responseDiv = document.createElement('div');
+        responseDiv.classList.add('form-response');
+        responseDiv.innerHTML = `<h4>Thank you, ${name}!</h4><p>We've received your message and will get back to you within 1-2 business days. 🐶</p>`;
+        form.parentNode.replaceChild(responseDiv, form);
+    });
+</script>
+
+</body>
+</html>
